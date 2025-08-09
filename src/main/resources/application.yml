@@ -1,0 +1,6 @@
+spring:
+  application:
+    name : spring-zookeeper-app
+zookeeper:
+  host: localhost:2181
+  leaderPath: /leader
